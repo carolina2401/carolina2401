@@ -1,37 +1,14 @@
-## Hi there 👋
+## About Me
 
-<!--
-**carolina2401/carolina2401** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a physician–scientist (MD, MSc, PhD) specializing in cancer genomics and biomedical data analysis. I analyze large-scale genomic and clinical datasets to identify patterns related to cancer risk, tumor biology, and precision oncology.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
-👩‍🔬 About Me
-
-I’m Carolina Sanabria, a physician–scientist (MD, MSc, PhD) specializing in cancer genomics and biomedical data analysis. I analyze large-scale genomic and clinical datasets to identify patterns related to cancer risk, tumor biology, and precision oncology.
-
-I work with R and Python for data cleaning, statistical analysis, and machine learning on high-dimensional datasets. My experience includes transcriptomic analysis (DESeq2), genetic data analysis (PLINK, ADMIXTURE), and data visualization (ggplot2, tidyverse). I have also performed tumor and germline variant interpretation to support hereditary cancer research and clinical insights.
+Interests: cancer genomics, genetic ancestry, transcriptomics, variant interpretation, computational biology, translational research, biomedical data science, scientific writing.
 
 Currently, I am strengthening my skills in SQL, Python and cloud AI concepts for applying ML in modern environments (Azure AI-900) through NPower Canada’s Junior Data Analyst program, focusing on querying structured data and building reproducible data workflows.
 
-🚀 Interests and domain focus
+**Goal:** Use data science, machine learning, and AI to generate actionable insights for precision oncology and clinical decision-making.
 
-Cancer genomics • Genetic ancestry • Transcriptomics • Variant interpretation • Computational biology • Translational research • Biomedical data science • Data-driven healthcare • Scientific Writing/Manuscripts
-
-🎯 Goal
-
-Use data science, machine learning, and AI to generate actionable insights for precision oncology and clinical decision-making.
-
+I’m open to connecting and collaborating with researchers, data scientists, and teams working in cancer genomics, machine learning, healthcare analytics, and translational biomedical data science.
 
 ## 🧪 Tech Stack
 
@@ -57,6 +34,7 @@ Use data science, machine learning, and AI to generate actionable insights for p
 ![DESeq2](https://img.shields.io/badge/DESeq2-4B8BBE?style=for-the-badge)
 ![PLINK](https://img.shields.io/badge/PLINK-003B5C?style=for-the-badge)
 ![ADMIXTURE](https://img.shields.io/badge/ADMIXTURE-8E44AD?style=for-the-badge)
+![Bulk RNA-seq](https://img.shields.io/badge/Bulk%20RNA--seq-1F6FEB?style=for-the-badge)
 ![Single-cell RNA-seq](https://img.shields.io/badge/Single--cell%20RNA--seq-2E86C1?style=for-the-badge)
 
 ---
@@ -68,7 +46,7 @@ Use data science, machine learning, and AI to generate actionable insights for p
 ![Cross Validation](https://img.shields.io/badge/Cross%20Validation-6A5ACD?style=for-the-badge)
 ![Statistical Modeling](https://img.shields.io/badge/Statistical%20Modeling-4B8BBE?style=for-the-badge)
 ![Supervised Learning](https://img.shields.io/badge/Supervised%20Learning-228B22?style=for-the-badge)
-![Unsupervised Learning (PCA)](https://img.shields.io/badge/Unsupervised%20Learning%20%28PCA%29-8E44AD?style=for-the-badge)
+![Unsupervised Learning](https://img.shields.io/badge/Unsupervised%20Learning-8E44AD?style=for-the-badge)
 
 ---
 
